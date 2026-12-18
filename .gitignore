@@ -1,0 +1,23 @@
+# Environment and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local database
+data/care.db
+
+
+outputs/charts/
+*.png
+*.jpg
+*.jpeg
